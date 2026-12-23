@@ -1,0 +1,72 @@
+1. Demonstrate the working of an E-Mail Client
+
+a. Assign IP Address to interfaces of Router, make port status as ON.
+
+b. Assign IP Address, Default Gateway  to PC's.
+
+c. Assign IP Address, Default Gateway  to Server.
+
+d. Configuration of Email Services at the server
+
+Go to the Server
+----------------
+Click on Services Tab
+Click on Email Tab- Check SMTP and POP3 is ON or not
+Add Domain as gmail.com, click on set button
+Add 2 users:
+1. username: user1 pwd:123
+2. username: user2 pwd:123
+
+e. Configuration of Email Services at the PC's.
+
+Go to the PC0 (1st PC)
+----------------
+Click on Desktop
+Click on Email Tab
+Add the following information:
+name: Yourname
+email add:user1@gmail.com
+incoming and outgoing mail server: 192.168.1.2
+username:user1
+pwd:123
+click on save
+
+Go to the PC1 (2nd PC)
+----------------
+Click on Desktop
+Click on Email Tab
+Add the following information:
+name: yourfriendsname
+email add:user2@gmail.com
+incoming and outgoing mail server: 192.168.1.2
+username:user2
+pwd:123
+click on save
+
+f. Checking Configuration by sending Email
+
+Go to PC0 (1st PC)
+---------
+Click on Desktop
+Click on Email Tab
+Click on Compose
+To: user2@gmail.com
+Subject: Test Mail
+Body: we are here to help you
+click on send
+
+Go to PC1 (2nd PC)
+---------
+Click on Desktop
+Click on Email Tab
+Click on Receive
+You can see the mail being sent
+click on reply
+write: Thanks. I have received the mail.
+
+Go to PC0 (1st PC)
+---------
+Click on Desktop
+Click on Email Tab
+Click on Receive
+You can see the reply mail being sent
